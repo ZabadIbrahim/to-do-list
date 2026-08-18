@@ -1,0 +1,254 @@
+.navbar {
+  background-color: #0d6efd;
+  padding: 15px;
+  color: white;
+  justify-content: space-between;
+  margin: 0px;
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  align-items: center;
+}
+
+#navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #02142f;
+  font-size: 20px;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  border-radius: 8px;
+  background-color: white;
+  right: 0;
+  top: 10px;
+  box-shadow: 0 5px 15px #0d6efd;
+}
+
+.dropdown a {
+  display: block;
+  padding: 12px;
+  color: #0d6efd;
+}
+
+.profile_menu {
+  display: none;
+  font-size: 30px;
+}
+
+.profile_menu:hover > .dropdown {
+  display: block;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef3f8;
+}
+
+h1 {
+  color: #0d6efd;
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #34495e;
+}
+
+.center-align {
+  text-align: center;
+}
+
+table {
+  background-color: white;
+  border: 1px solid #0d6efd;
+  border-radius: 10px;
+  border-collapse: collapse;
+  overflow: hidden;
+  box-shadow: 0px 5px 15px rgba(63, 11, 221, 0.2);
+  width: 100%;
+  table-layout: fixed;
+}
+
+tbody {
+  font-size: 12px;
+}
+
+th {
+  padding: 10px;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+td {
+  text-align: center;
+  word-wrap: break-word;
+  padding: 0px 12px 0px 12px;
+}
+
+tr:nth-child(even) {
+  background-color: #ebf0f6;
+}
+
+tr:nth-child(odd) {
+  background-color: white;
+}
+
+tr:hover {
+  background-color: #d4e2ec;
+  color: #296ee4;
+}
+
+.pink {
+  color: pink;
+}
+
+hr {
+  border: 1px solid #0d6efd;
+  width: 30%;
+  margin-bottom: 30px;
+}
+
+.container {
+  width: 100%;
+  margin: auto;
+}
+
+.success {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+  background-color: green;
+}
+
+.success:hover {
+  background-color: white;
+  border: 1px solid green;
+  color: green;
+}
+
+.warning {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+  background-color: orange;
+}
+
+.warning:hover {
+  background-color: white;
+  border: 1px solid orange; /* Fixed spelling typo */
+  color: orange;
+}
+
+.danger {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+  background-color: red;
+}
+
+.danger:hover {
+  background-color: white;
+  border: 1px solid red;
+  color: red;
+}
+
+#alrt_toast {
+  color: white;
+  background-color: green;
+  font-style: italic;
+  padding: 5px 0px 5px 0px;
+  width: 100%;
+  margin: 10px 0px 10px 0px;
+  visibility: hidden;
+}
+
+#alrt_toast.show {
+  visibility: visible;
+}
+
+.signup_tbl {
+  width: 40%;
+  background-color: #d5e5fc;
+  padding: 30px;
+  border: 1px solid #0d6efd;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px #0d6efd;
+}
+
+.signup_tbl p {
+  color: red;
+  margin: 0;
+}
+
+.signup_tbl button {
+  margin: 20px;
+}
+
+.form-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.blue_label {
+  color: blue;
+  font-weight: bold;
+}
+
+/* --- Added for To-Do List Features --- */
+.task-completed {
+  text-decoration: line-through;
+  color: #888888;
+}
+
+.badge {
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+}
+
+.priority-high {
+  background-color: #dc3545;
+}
+
+.priority-medium {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.priority-low {
+  background-color: #198754;
+}

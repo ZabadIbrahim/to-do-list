@@ -1,0 +1,160 @@
+<!doctype html>
+
+<html>
+  <head>
+    <title>View Tasks - To-Do List</title>
+    <link rel="stylesheet" href="app.css" />
+    <script src="app.js"></script>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #eef3f8;
+      }
+      h1 {
+        color: #0d6efd;
+        letter-spacing: 1px;
+      }
+      h2 {
+        color: #34495e;
+      }
+      .center-align {
+        text-align: center;
+      }
+      table {
+        background-color: white;
+        border: 1px solid #0d6efd;
+        border-radius: 10px;
+        border-collapse: collapse;
+        overflow: hidden;
+        box-shadow: 0px 5px 15px rgba(63, 11, 221, 0.2);
+        width: 100%;
+        table-layout: fixed;
+      }
+      tbody {
+        font-size: 12px;
+      }
+      th {
+        padding: 10px;
+        font-size: 14px;
+        word-wrap: break-word;
+      }
+      td {
+        text-align: center;
+        word-wrap: break-word;
+        padding: 0px 12px 0px 12px;
+      }
+      tr:nth-child(even) {
+        background-color: #ebf0f6;
+      }
+      tr:nth-child(odd) {
+        background-color: white;
+      }
+      tr:hover {
+        background-color: #d4e2ec;
+        color: #296ee4;
+      }
+
+      .pink {
+        color: pink;
+      }
+
+      hr {
+        border: 1px solid #0d6efd;
+        width: 30%;
+        margin-bottom: 30px;
+      }
+      .container {
+        width: 100%;
+        margin: auto;
+      }
+      .success {
+        padding: 8px;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+        margin: 5px;
+        background-color: green;
+      }
+      .success:hover {
+        background-color: white;
+        border: 1px solid green;
+        color: green;
+      }
+      .danger {
+        padding: 8px;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+        margin: 5px;
+        background-color: red;
+      }
+      .danger:hover {
+        background-color: white;
+        border: 1px solid red;
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="navbar"></div>
+    <h1 class="center-align">To-Do List App</h1>
+    <hr class="center-align" />
+
+    <h2 class="center-align">Task List</h2>
+    <div class="container">
+      <table>
+        <thead>
+          <tr>
+            <th>Task Title</th>
+            <th>Description</th>
+            <th>Due Date</th>
+            <th>Priority</th>
+            <th>Category</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Submit Web Assignment</td>
+            <td>Complete HTML/CSS conversion for To-Do List</td>
+            <td>2026-07-28</td>
+            <td>High</td>
+            <td>Assignment</td>
+            <td>Pending</td>
+            <td>
+              <a href="edit.html"><button class="success">Edit</button> </a>
+              <button class="danger">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Buy Grocery</td>
+            <td>Buy milk, bread, and fruits</td>
+            <td>2026-07-26</td>
+            <td>Medium</td>
+            <td>Personal</td>
+            <td>Completed</td>
+            <td>
+              <a href="edit.html"><button class="success">Edit</button> </a>
+              <button class="danger">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Read JavaScript Book</td>
+            <td>Read chapter 5 on DOM Manipulation</td>
+            <td>2026-07-30</td>
+            <td>Low</td>
+            <td>Study</td>
+            <td>Pending</td>
+            <td>
+              <a href="edit.html"><button class="success">Edit</button> </a>
+              <button class="danger">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>

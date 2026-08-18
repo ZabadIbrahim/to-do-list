@@ -1,0 +1,45 @@
+<!doctype html>
+
+<html>
+  <head>
+    <title>Login - To-Do List</title>
+    <link rel="stylesheet" href="app.css" />
+    <script src="app.js"></script>
+  </head>
+  <body>
+    <div id="navbar"></div>
+    <center>
+      <h1 id="hd_add_h1">To-Do List App</h1>
+      <hr />
+    </center>
+    <center>
+      <h2>Login</h2>
+      <div id="alrt_toast" class=""></div>
+      <table>
+        <tr>
+          <td><label for="txt_email">Email Address: </label></td>
+          <td>
+            <input type="email" id="txt_email" placeholder="email address" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="txt_password">Password: </label></td>
+          <td>
+            <input type="password" placeholder="password" id="txt_password" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <button class="danger" id="btn_signup">Sign Up</button>
+          </td>
+          <td>
+            <button class="success" id="btn_login" onclick="login()">
+              Login
+            </button>
+          </td>
+        </tr>
+      </table>
+    </center>
+  </body>
+</html>
